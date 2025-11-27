@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на День Рождения</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="invitation-card">
+            <div class="header">
+                <div class="photo-container">
+                    <img src="photo.jpg" alt="Birganym" class="photo" id="photo" onerror="this.style.display='none'; this.parentElement.style.background='#f0f0f0';">
+                </div>
+                <h1 class="title">Birganym</h1>
+                <p class="subtitle">19 лет</p>
+            </div>
+
+            <div class="content">
+                <p class="greeting">Дорогие друзья!</p>
+                <p class="message">Приглашаю вас отпраздновать мой день рождения</p>
+
+                <div class="details">
+                    <div class="detail-item">
+                        <div class="icon">📅</div>
+                        <div class="detail-content">
+                            <h3>Дата</h3>
+                            <p>9 декабря</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-item">
+                        <div class="icon">⏰</div>
+                        <div class="detail-content">
+                            <h3>Время</h3>
+                            <p>20:00</p>
+                            <p class="sub-detail">Сбор гостей</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-item">
+                        <div class="icon">📍</div>
+                        <div class="detail-content">
+                            <h3>Место</h3>
+                            <p>г. Астана</p>
+                            <p class="sub-detail">БЦ Москва, 24 этаж</p>
+                            <p class="sub-detail">Заведение TAU</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-item">
+                        <div class="icon">👔</div>
+                        <div class="detail-content">
+                            <h3>Дресс-код</h3>
+                            <p>Smart Casual</p>
+                            <p class="sub-detail">Элегантно и стильно</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-section">
+                    <h3 class="map-title">📍 Карта места проведения</h3>
+                    <div id="map" class="map-container"></div>
+                </div>
+
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">0</span>
+                        <span class="countdown-label">дней</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">0</span>
+                        <span class="countdown-label">часов</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">0</span>
+                        <span class="countdown-label">минут</span>
+                    </div>
+                </div>
+
+                <div class="contact-section">
+                    <h3 class="contact-title">Подтверждение присутствия</h3>
+                    <p class="contact-text">Пожалуйста, сообщите о своем присутствии заранее</p>
+                    <div class="contact-buttons">
+                        <a href="tel:+87753706132" class="contact-btn phone-btn">
+                            <span class="btn-icon">📞</span>
+                            <span>Позвонить</span>
+                        </a>
+                        <a href="https://wa.me/87753706132" class="contact-btn whatsapp-btn" target="_blank">
+                            <span class="btn-icon">💬</span>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="calendar-section">
+                    <h3 class="calendar-title">📅 Добавить в календарь</h3>
+                    <p class="calendar-subtitle">Сохраните событие в своем календаре</p>
+                    <div class="calendar-buttons">
+                        <button class="calendar-btn" id="addToCalendar">
+                            <span class="btn-icon">📅</span>
+                            <span>Добавить в календарь</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="link-section">
+                    <h3 class="link-title">🔗 Ссылка на приглашение</h3>
+                    <p class="link-subtitle">Скопируйте ссылку и отправьте друзьям</p>
+                    <div class="link-container">
+                        <input type="text" id="invitationLink" class="link-input" readonly value="">
+                        <button class="link-copy-btn" id="copyLinkBtn">
+                            <span class="btn-icon">📋</span>
+                            <span>Копировать</span>
+                        </button>
+                    </div>
+                    <div class="copy-success" id="copySuccess" style="display: none;">
+                        ✅ Ссылка скопирована!
+                    </div>
+                </div>
+
+                <div class="program-section">
+                    <h3 class="program-title">Что вас ждет:</h3>
+                    <div class="program-items">
+                        <div class="program-item">🎂 Торт и угощения</div>
+                        <div class="program-item">🎵 Музыка и танцы</div>
+                        <div class="program-item">📸 Фотосессия</div>
+                        <div class="program-item">🎁 Сюрпризы</div>
+                    </div>
+                </div>
+
+                <div class="footer">
+                    <p class="closing">Жду вас с нетерпением</p>
+                    <div class="decorative-line"></div>
+                    <p class="signature">Birganym</p>
+                </div>
+
+                <div class="guests-section">
+                    <h3 class="guests-title">Список гостей</h3>
+                    <p class="guests-subtitle">Оставьте свое имя, чтобы другие знали, кто будет на празднике</p>
+                    
+                    <form class="guest-form" id="guestForm">
+                        <div class="form-group">
+                            <input 
+                                type="text" 
+                                id="guestName" 
+                                class="guest-input" 
+                                placeholder="Введите ваше имя" 
+                                required
+                                maxlength="50"
+                            >
+                            <button type="submit" class="guest-submit-btn">
+                                <span class="btn-icon">✨</span>
+                                <span>Добавить</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="guests-list" id="guestsList">
+                        <p class="no-guests" id="noGuests">Пока никто не добавился. Будьте первым! 🎉</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
